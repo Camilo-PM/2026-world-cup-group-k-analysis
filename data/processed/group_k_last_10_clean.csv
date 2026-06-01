@@ -1,0 +1,41 @@
+team,date,opponent,gf,ga,result,goal_difference,result_clean,points
+Colombia,2026-03-29,fr France,1.0,3.0,L,-2.0,Loss,0
+Colombia,2026-03-26,hr Croatia,1.0,2.0,L,-1.0,Loss,0
+Colombia,2025-11-18,au Australia,3.0,0.0,W,3.0,Win,3
+Colombia,2025-11-15,nz New Zealand,2.0,1.0,W,1.0,Win,3
+Colombia,2025-10-14,ca Canada,0.0,0.0,D,0.0,Draw,1
+Colombia,2025-10-11,mx Mexico,4.0,0.0,W,4.0,Win,3
+Colombia,2025-09-09,ve Venezuela,6.0,3.0,W,3.0,Win,3
+Colombia,2025-09-04,bo Bolivia,3.0,0.0,W,3.0,Win,3
+Colombia,2025-06-10,ar Argentina,1.0,1.0,D,0.0,Draw,1
+Colombia,2025-06-06,pe Peru,0.0,0.0,D,0.0,Draw,1
+DR Congo,2026-03-31,jm Jamaica,1.0,0.0,W,1.0,Win,3
+DR Congo,2026-03-25,bm Bermuda,2.0,0.0,W,2.0,Win,3
+DR Congo,2026-01-06,dz Algeria,0.0,1.0,L,-1.0,Loss,0
+DR Congo,2025-12-30,bw Botswana,3.0,0.0,W,3.0,Win,3
+DR Congo,2025-12-27,sn Senegal,1.0,1.0,D,0.0,Draw,1
+DR Congo,2025-12-23,bj Benin,1.0,0.0,W,1.0,Win,3
+DR Congo,2025-11-13,cm Cameroon,1.0,0.0,W,1.0,Win,3
+DR Congo,2025-10-14,sd Sudan,1.0,0.0,W,1.0,Win,3
+DR Congo,2025-10-10,tg Togo,1.0,0.0,W,1.0,Win,3
+DR Congo,2025-09-09,sn Senegal,2.0,3.0,L,-1.0,Loss,0
+Portugal,2026-03-31,us United States,2.0,0.0,W,2.0,Win,3
+Portugal,2026-03-28,mx Mexico,0.0,0.0,D,0.0,Draw,1
+Portugal,2025-11-16,am Armenia,9.0,1.0,W,8.0,Win,3
+Portugal,2025-11-13,ie Rep. of Ireland,0.0,2.0,L,-2.0,Loss,0
+Portugal,2025-10-14,hu Hungary,2.0,2.0,D,0.0,Draw,1
+Portugal,2025-10-11,ie Rep. of Ireland,1.0,0.0,W,1.0,Win,3
+Portugal,2025-09-09,hu Hungary,3.0,2.0,W,1.0,Win,3
+Portugal,2025-09-06,am Armenia,5.0,0.0,W,5.0,Win,3
+Portugal,2025-06-04,de Germany,2.0,1.0,W,1.0,Win,3
+Portugal,2025-03-23,dk Denmark,5.0,2.0,W,3.0,Win,3
+Uzbekistan,2025-10-13,uy Uruguay,1.0,2.0,L,-1.0,Loss,0
+Uzbekistan,2025-10-09,kw Kuwait,2.0,0.0,W,2.0,Win,3
+Uzbekistan,2025-06-10,qa Qatar,3.0,0.0,W,3.0,Win,3
+Uzbekistan,2025-06-05,ae UAE,0.0,0.0,D,0.0,Draw,1
+Uzbekistan,2025-03-25,ir IR Iran,2.0,2.0,D,0.0,Draw,1
+Uzbekistan,2025-03-20,kg Kyrgyz Republic,1.0,0.0,W,1.0,Win,3
+Uzbekistan,2024-11-19,kp Korea DPR,1.0,0.0,W,1.0,Win,3
+Uzbekistan,2024-11-14,qa Qatar,2.0,3.0,L,-1.0,Loss,0
+Uzbekistan,2024-10-15,ae UAE,1.0,0.0,W,1.0,Win,3
+Uzbekistan,2024-10-10,ir IR Iran,0.0,0.0,D,0.0,Draw,1
